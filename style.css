@@ -1,0 +1,19 @@
+img{
+    height:200px;
+    width:200px;
+
+}
+.container{
+    display: flex;
+    gap:10px;
+    height:70vh;
+    align-items: center;
+    justify-content: center;
+
+}
+.big{
+    height: 400px;
+    width:500px;
+    border:solid;
+    margin-left:25%
+}
